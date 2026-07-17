@@ -1,0 +1,3 @@
+# belajar-git
+-pertama saya belajar Git dan GitHub
+-kedua saya  belajar  VS-code
